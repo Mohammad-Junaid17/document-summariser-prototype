@@ -1,0 +1,13 @@
+datasets
+transformers
+torch
+psutil
+rouge-score
+nltk
+scikit-learn
+networkx
+numpy
+pandas
+streamlit
+sentencepiece
+protobuf

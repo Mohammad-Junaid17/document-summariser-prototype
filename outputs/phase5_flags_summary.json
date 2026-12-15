@@ -1,0 +1,27 @@
+{
+  "model": "google/pegasus-cnn_dailymail",
+  "total_rows": 15,
+  "news_rows": 8,
+  "policy_rows": 7,
+  "rows_with_flags": 3,
+  "flags_detail": [
+    {
+      "id": "news_14",
+      "source_type": "news",
+      "flagged_missing_names": "Mtley Cre's Vince Neil",
+      "flagged_missing_numbers": "None"
+    },
+    {
+      "id": "news_61",
+      "source_type": "news",
+      "flagged_missing_names": "Danny Cevallos; Cevallo",
+      "flagged_missing_numbers": "None"
+    },
+    {
+      "id": "policy_6",
+      "source_type": "policy",
+      "flagged_missing_names": "Pursuant",
+      "flagged_missing_numbers": "None"
+    }
+  ]
+}

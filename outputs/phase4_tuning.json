@@ -1,0 +1,163 @@
+{
+  "model": "google/pegasus-cnn_dailymail",
+  "device": "cuda",
+  "textrank_val_rougeL": 23.91,
+  "runs": {
+    "len_30_100_beams_2_overlap_0": {
+      "min_length": 30,
+      "max_length": 100,
+      "num_beams": 2,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 36.71,
+        "rouge2": 16.52,
+        "rougeL": 26.4
+      },
+      "total_time_sec": 30.28
+    },
+    "len_30_100_beams_2_overlap_2": {
+      "min_length": 30,
+      "max_length": 100,
+      "num_beams": 2,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 36.26,
+        "rouge2": 16.49,
+        "rougeL": 25.08
+      },
+      "total_time_sec": 31.93
+    },
+    "len_30_100_beams_4_overlap_0": {
+      "min_length": 30,
+      "max_length": 100,
+      "num_beams": 4,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 35.39,
+        "rouge2": 14.6,
+        "rougeL": 26.97
+      },
+      "total_time_sec": 32.91
+    },
+    "len_30_100_beams_4_overlap_2": {
+      "min_length": 30,
+      "max_length": 100,
+      "num_beams": 4,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 35.77,
+        "rouge2": 15.56,
+        "rougeL": 26.47
+      },
+      "total_time_sec": 35.09
+    },
+    "len_40_140_beams_2_overlap_0": {
+      "min_length": 40,
+      "max_length": 140,
+      "num_beams": 2,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 37.62,
+        "rouge2": 16.24,
+        "rougeL": 25.39
+      },
+      "total_time_sec": 31.09
+    },
+    "len_40_140_beams_2_overlap_2": {
+      "min_length": 40,
+      "max_length": 140,
+      "num_beams": 2,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 36.19,
+        "rouge2": 15.9,
+        "rougeL": 24.36
+      },
+      "total_time_sec": 35.07
+    },
+    "len_40_140_beams_4_overlap_0": {
+      "min_length": 40,
+      "max_length": 140,
+      "num_beams": 4,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 37.08,
+        "rouge2": 15.12,
+        "rougeL": 27.3
+      },
+      "total_time_sec": 33.34
+    },
+    "len_40_140_beams_4_overlap_2": {
+      "min_length": 40,
+      "max_length": 140,
+      "num_beams": 4,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 36.56,
+        "rouge2": 15.37,
+        "rougeL": 26.77
+      },
+      "total_time_sec": 37.38
+    },
+    "len_60_180_beams_2_overlap_0": {
+      "min_length": 60,
+      "max_length": 180,
+      "num_beams": 2,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 37.09,
+        "rouge2": 15.16,
+        "rougeL": 24.56
+      },
+      "total_time_sec": 37.29
+    },
+    "len_60_180_beams_2_overlap_2": {
+      "min_length": 60,
+      "max_length": 180,
+      "num_beams": 2,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 37.92,
+        "rouge2": 15.78,
+        "rougeL": 24.54
+      },
+      "total_time_sec": 38.97
+    },
+    "len_60_180_beams_4_overlap_0": {
+      "min_length": 60,
+      "max_length": 180,
+      "num_beams": 4,
+      "chunk_overlap": 0,
+      "overall": {
+        "count": 10,
+        "rouge1": 36.32,
+        "rouge2": 14.95,
+        "rougeL": 25.43
+      },
+      "total_time_sec": 41.76
+    },
+    "len_60_180_beams_4_overlap_2": {
+      "min_length": 60,
+      "max_length": 180,
+      "num_beams": 4,
+      "chunk_overlap": 2,
+      "overall": {
+        "count": 10,
+        "rouge1": 37.19,
+        "rouge2": 15.58,
+        "rougeL": 24.99
+      },
+      "total_time_sec": 44.44
+    }
+  }
+}

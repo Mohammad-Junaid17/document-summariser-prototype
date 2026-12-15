@@ -1,0 +1,270 @@
+{
+  "validation": {
+    "textrank": {
+      "overall": {
+        "count": 10,
+        "rouge1": 35.78,
+        "rouge2": 15.03,
+        "rougeL": 23.91
+      },
+      "news": {
+        "count": 5,
+        "rouge1": 30.91,
+        "rouge2": 10.71,
+        "rougeL": 22.11
+      },
+      "policy": {
+        "count": 5,
+        "rouge1": 40.65,
+        "rouge2": 19.35,
+        "rougeL": 25.71
+      }
+    },
+    "lead_3": {
+      "overall": {
+        "count": 10,
+        "rouge1": 31.82,
+        "rouge2": 15.17,
+        "rougeL": 23.55
+      },
+      "news": {
+        "count": 5,
+        "rouge1": 37.72,
+        "rouge2": 17.9,
+        "rougeL": 29.03
+      },
+      "policy": {
+        "count": 5,
+        "rouge1": 25.92,
+        "rouge2": 12.43,
+        "rougeL": 18.08
+      }
+    },
+    "predictions": [
+      {
+        "id": "news_10",
+        "source": "news",
+        "textrank_summary": "London (CNN)A 19-year-old man was charged Wednesday with terror offenses after he was arrested as he returned to Britain from Turkey, London's Metropolitan Police said. Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday after he arrived on a flight from Istanbul, police said. Rashid is due to appear in Westminster Magistrates' Court on Wednesday, police said.",
+        "lead_3_summary": "London (CNN)A 19-year-old man was charged Wednesday with terror offenses after he was arrested as he returned to Britain from Turkey, London's Metropolitan Police said. Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday after he arrived on a flight from Istanbul, police said. He's been charged with engaging in conduct in preparation of acts of terrorism, and with engaging in conduct with the intention of assisting others to commit acts of terrorism."
+      },
+      {
+        "id": "news_22",
+        "source": "news",
+        "textrank_summary": "Fresh fruit prices are projected to rise between 2.5% and 3.5%, and vegetables between 2% and 3%, close to historical average increases, Kuhns said. Whether the California drought will affect food prices again this year is unknown, thanks to a strong dollar. While not as bad as California, Texas and Oklahoma are also seeing extreme and exceptional drought -- the two worst categories -- in several parts of their states, the U.S. Drought Monitor said this week.",
+        "lead_3_summary": "Los Angeles (CNN)It's more than just one state's internal problem. The historic California drought hurts the rest of the union, too. That's because California is a breadbasket to the nation, growing more than a third of its vegetables and nearly two-thirds of its fruits and nuts."
+      },
+      {
+        "id": "news_36",
+        "source": "news",
+        "textrank_summary": "And that blood moon we just had -- is it pure coincidence that it fell around Easter? Since the timing of moon phases doesn't jibe with Earth's orbit -- which is how we determine the length of a year now -- Passover's exact date moves around -- and so does Easter's. But ... if the full moon fell on Sunday, Easter would be pushed down a week.",
+        "lead_3_summary": "(CNN)Easter is a cornerstone event in the Christian faith, but it's surrounded by interesting quirks. It celebrates the completion of Christ's mission of salvation in the Crucifixion and Resurrection. By dying on Good Friday, Christ atoned for the sins of others; by rising from the grave on Sunday, Christ conquered death."
+      },
+      {
+        "id": "news_1",
+        "source": "news",
+        "textrank_summary": "That's according to Washington State University, where the dog -- a friendly white-and-black bully breed mix now named Theia -- has been receiving care at the Veterinary Teaching Hospital. \"She's a true miracle dog and she deserves a good life.\" Theia is only one year old but the dog's brush with death did not leave her unscathed. The veterinary hospital's Good Samaritan Fund committee awarded some money to help pay for the dog's treatment, but Mellado has set up a fundraising page to help meet the remaining cost of the dog's care.",
+        "lead_3_summary": "(CNN)Never mind cats having nine lives. A stray pooch in Washington State has used up at least three of her own after being hit by a car, apparently whacked on the head with a hammer in a misguided mercy killing and then buried in a field -- only to survive. That's according to Washington State University, where the dog -- a friendly white-and-black bully breed mix now named Theia -- has been receiving care at the Veterinary Teaching Hospital."
+      },
+      {
+        "id": "news_35",
+        "source": "news",
+        "textrank_summary": "(CNN)The terrorist group Al-Shabaab has claimed an attack on Garissa University College in eastern Kenya, in which many people have been killed and still more taken hostage. Al-Shabaab incursions triggered a military response by the government in Nairobi, which sent troops to Somalia as part of an African Union mission in support of Somalia's internationally recognized government that had been under pressure from Al-Shabaab and other militants for several years. Al-Shabaab is predominantly driven by the same radical interpretation of the Koran as al-Qaeda and ISIS (also known as Islamic State), but also employs more opportunistic approaches to shoring up local support.",
+        "lead_3_summary": "(CNN)The terrorist group Al-Shabaab has claimed an attack on Garissa University College in eastern Kenya, in which many people have been killed and still more taken hostage. The attack is another step in the ongoing escalation of the terrorist group's activities, and a clear indicator that the security situation in East Africa is deteriorating fast. Somalia-based Al-Shabaab has been behind a string of recent attacks in Kenya, the most well-known of them being the massacre at the Westgate Shopping Centre in Nairobi in 2013."
+      },
+      {
+        "id": "policy_12",
+        "source": "policy",
+        "textrank_summary": "(a) Due Process.--Paragraph (6) of section 496(a) of the Higher Education Act of 1965 (20 U.S.C. (b) Additional Criteria.--Section 496(a) is amended-- (1) by striking ``and'' at the end of paragraph (7); (2) by striking the period at the end of paragraph (8) and inserting a semicolon; and (3) by adding at the end the following new paragraphs: ``(9) if an agency or association conducts an assessment of an institution's governing board-- ``(A) such assessment shall consistently apply the accreditation standard, to the greatest extent possible, to any State-appointed receiver, special trustee, or similar interim governing authority, until such time as governing authority is returned to the regular governing board; and ``(B) such agency or association shall not terminate accreditation solely on the ground that the institution is under interim management of a State- appointed receiver, special trustee, or similar governing authority unless the agency or association determines that there are other deficiencies at the institution that provide grounds for termination, and that, after providing due process required by this section, the interim governing authority has not corrected such deficiencies within a reasonable period of time; and ``(10) such agency or association, and any officer or subdivision of such agency or association that makes accreditation recommendations to its decision-making board, shall conduct meetings open to public observation and comment and shall, at least 7 days before the time of any such meeting, post and distribute its meeting agenda electronically and otherwise to the public, and, for purposes of this paragraph-- ``(A) the term `meetings' includes all meetings, hearings, appeals, deliberations, and votes on accreditation matters regarding any educational institution or on accrediting standards, policies, or procedures; and ``(B) the Secretary shall issue regulations to implement this paragraph.''. (c) Recognition of State Accrediting Agencies.--Section 496(a)(3)(B) (20 U.S.C.",
+        "lead_3_summary": "SECTION 1. RECOGNITION OF ACCREDITING AGENCIES AND ASSOCIATIONS. (a) Due Process.--Paragraph (6) of section 496(a) of the Higher Education Act of 1965 (20 U.S.C."
+      },
+      {
+        "id": "policy_23",
+        "source": "policy",
+        "textrank_summary": "1395w-2) is amended by adding at the end the following new subsection: ``(c)(1)(A) Each provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests shall post in a conspicuous place a notice to employees that indicates the manner in which to report instances of noncompliance with conditions of participation under this title of the provider or laboratory (as the case may be), including deficiencies with respect to testing, quality, and inadequately trained personnel. ``(B)(i) A notice under subparagraph (A) shall include-- ``(I) the name and contact information of the appropriate entity, accreditation organization, or State or Federal agency to report instances of noncompliance; and ``(II) a description of the rights and protections under this section of individuals who report instances of noncompliance. ``(ii) The Secretary shall specify the form of the notice. ``(2)(A) A provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests shall not discriminate or retaliate in any manner against any employee of the provider or laboratory (as the case may be) because that employee, or any other person, has presented a grievance or complaint, or has initiated or cooperated in any investigation or proceeding of any kind, relating to the clinical diagnostic laboratory tests performed by the provider or laboratory (as the case may be) or other requirements and prohibitions of this title. ``(B) An employee of a provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests who has been discriminated or retaliated against in employment in violation of this subsection may initiate judicial action in a United States District Court and shall be entitled to reinstatement, reimbursement for lost wages and work benefits caused by the unlawful acts of the employing provider or laboratory (as the case may be). 1395w-2), as amended by section 2(a), is further amended by adding at the end the following new subsections: ``(d)(1) Upon receipt of a report of an instance of noncompliance with conditions of participation by a provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests, the investigative organization shall-- ``(A) provide notice to the Secretary and other investigative organizations involved of receipt of the report within 3 business days of such receipt using a standard format and manner of transmission developed by the Secretary for such purpose; ``(B) promptly determine whether to investigate the report; and ``(C) if appropriate, promptly investigate the report. ``(2) In measuring performance of an investigative organization under a contract entered into with the Secretary, the Secretary shall provide for appropriate adjustments to payments under the contract for failure to carry out the responsibilities of this subsection. ``(3) In this subsection, the term `investigative organization' means an accreditation organization, a State agency, or other entity responsible for surveys of such providers or clinical laboratories. ``(e)(1) Each provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests shall be subject to a standard survey, to be conducted without any prior notice to the provider or laboratory (as the case may be). (b) Clerical Amendment.--The heading of such section, as amended by section 2(b), is further amended by adding at the end the following: ``; unannounced surveys''.",
+        "lead_3_summary": "This Act may be cited as the ``Clinical Laboratory Compliance Improvement Act of 2004''. SEC. 2. PROTECTION OF EMPLOYEES OF PROVIDERS AND SUPPLIERS OF CLINICAL DIAGNOSTIC LABORATORY TESTS WHO REPORT VIOLATIONS."
+      },
+      {
+        "id": "policy_7",
+        "source": "policy",
+        "textrank_summary": "3796d-6) is amended by adding at the end the following new paragraphs: ``(4) The term `eligible dependent' means-- ``(A) any public safety officer who is eligible to receive benefits under section 1201(b); ``(B) the child of any public safety officer who is described in section 1201(a), or who is eligible to receive benefits under section 1201(b); and ``(C) the spouse of any public safety officer described in subparagraph (B) at the time of such officer's death or on the date of such officer's totally and permanently disabling injury. ``(5) The term `public safety officer' includes-- ``(A) any public safety officer described in paragraph (9) of section 1204; and ``(B) any other individual who is employed by any Federal, State, county, or local agency and, as a result of such employment, is-- ``(i) empowered by law to conduct an investigation of or to make an arrest for a felony offense; or ``(ii) authorized by law to prosecute or participate in the prosecution of a felony offense.''. In this title: (1) Deceased or disabled officer.--The term ``deceased or disabled officer'' means a public safety officer with respect to whom the Bureau of Justice Assistance has determined, in accordance with section 1201 of the Omnibus Crime Control and Safe Streets Act of 1968 (42 U.S.C. (6) Public safety officer.--The term ``public safety officer'' has the meaning given such term in section 1217 of the Omnibus Crime Control and Safe Streets Act of 1968 (42 U.S.C.",
+        "lead_3_summary": "Carey Public Safety Officer Benefits Enhancement Act''. TITLE I--EDUCATIONAL ASSISTANCE TO OFFICERS DISABLED IN THE LINE OF DUTY SEC. 101. BASIC ELIGIBILITY."
+      },
+      {
+        "id": "policy_30",
+        "source": "policy",
+        "textrank_summary": "(c) Amount of Educational Assistance.-- (1) In general.--Section 3532 of title 38, United States Code, is amended to read as follows: ``Sec. 3532. (F) Paragraph (1) of section 3565(b) of such title is amended to read as follows: ``(1) educational assistance payable under section 3532 of this title, including the special training allowance referred to in subsection (b)(7) of such section, shall be paid at the rate of $0.50 for each dollar; and''. (2)(A) Section 3531 of such title is amended-- (i) in subsection (a), by striking ``an educational assistance allowance'' and inserting ``educational assistance''; and (ii) in subsection (b), by striking ``allowance''.",
+        "lead_3_summary": "SECTION 1. EXPANSION AND ENHANCEMENT OF EDUCATIONAL ASSISTANCE FOR SURVIVORS AND DEPENDENTS OF VETERANS. (a) Termination of Durational Limitation on Use of Educational Assistance.-- (1) Termination of limitation and restatement of continuing requirements.--Subsection (a) of section 3511 of title 38, United States Code, is amended to read as follows: ``(a)(1) Notwithstanding any other provision of this chapter or chapter 36 of this title, any payment of educational assistance described in paragraph (2) shall not be charged against the entitlement of any individual under this chapter. ``(2) The payment of educational assistance referred to in paragraph (1) is the payment of such assistance to an individual for pursuit of a course or courses under this chapter if the Secretary finds that the individual-- ``(A) had to discontinue such course pursuit as a result of being ordered to serve on active duty under section 688, 12301(a), 12301(d), 12301(g), 12302, or 12304 of title 10; and ``(B) failed to receive credit or training time toward completion of the individual's approved educational, professional, or vocational objective as a result of having to discontinue, as described in subparagraph (A), the course pursuit.''."
+      },
+      {
+        "id": "policy_127",
+        "source": "policy",
+        "textrank_summary": "(a) In General.-- (1) Coordination of sale of distressed notes.--The Secretary of Agriculture shall sell, under terms established by the Secretary of the Treasury, distressed notes and other obligations held by the Department of Agriculture. (3) Contract provisions.--The sale of distressed notes or other obligations pursuant to this section shall not alter the terms specified in the note or other obligation. (4) Notification; notice and comment.--Not less than 60 days before the sale of a distressed note or other obligation pursuant to this section, the Secretary of Agriculture shall notify the borrower that the Department of Agriculture intends to sell such note or other obligation.",
+        "lead_3_summary": "This Act may be cited as the ``Generating American Income and Infrastructure Now Act''. SEC. 2. REQUIRED SALE OF DISTRESSED NOTES AND OTHER OBLIGATIONS."
+      }
+    ]
+  },
+  "test": {
+    "textrank": {
+      "overall": {
+        "count": 20,
+        "rouge1": 33.21,
+        "rouge2": 14.71,
+        "rougeL": 23.32
+      },
+      "news": {
+        "count": 10,
+        "rouge1": 22.25,
+        "rouge2": 5.36,
+        "rougeL": 15.85
+      },
+      "policy": {
+        "count": 10,
+        "rouge1": 44.17,
+        "rouge2": 24.05,
+        "rougeL": 30.79
+      }
+    },
+    "lead_3": {
+      "overall": {
+        "count": 20,
+        "rouge1": 20.58,
+        "rouge2": 8.02,
+        "rougeL": 15.34
+      },
+      "news": {
+        "count": 10,
+        "rouge1": 20.08,
+        "rouge2": 5.2,
+        "rougeL": 15.05
+      },
+      "policy": {
+        "count": 10,
+        "rouge1": 21.09,
+        "rouge2": 10.85,
+        "rougeL": 15.64
+      }
+    },
+    "predictions": [
+      {
+        "id": "news_34",
+        "source": "news",
+        "textrank_summary": "Pacific Daylight Time, when the moon began moving into Earth's shadow. A lunar eclipse happens when the sun, Earth and moon form a straight line in space, with the Earth smack in the middle. Did you see the total lunar eclipse?",
+        "lead_3_summary": "(CNN)Sky watchers in western North America are in for a treat: a nearly five-minute total lunar eclipse this morning. Here's how it's unfolding: . It started at 3:16 a.m."
+      },
+      {
+        "id": "news_14",
+        "source": "news",
+        "textrank_summary": "Just ask Vince, Whitney, Roseanne, Jimi and Michael. To say Neil butchered the song before the Las Vegas Outlaws Arena Football League game would be unkind to those in the profession. Guitar slinger Jimi Hendrix inflamed mainstream America with his psychedelic take on the national anthem to the delight of the Woodstock generation.",
+        "lead_3_summary": "(CNN)If you're famous and performing the American national anthem, be prepared to become a national hero or a national disgrace. Facts are facts. Just ask Vince, Whitney, Roseanne, Jimi and Michael."
+      },
+      {
+        "id": "news_61",
+        "source": "news",
+        "textrank_summary": "FedEx. That is the idea behind the \"common carrier\" exception to possession, and a large part of FedEx's compelling legal argument. On the other hand, FedEx argues that it is indeed a common carrier, performing the normal duties of a common carrier, because (a) it is engaged in the business of transportation of property and (b) it offers its services to the public generally.",
+        "lead_3_summary": "(CNN)The United States Department of Justice has named a new defendant in the war on drugs, and the charges are serious indeed. A 15-count indictment filed in federal court in California bristles with accusations of conspiracies, transporting prescription pharmaceuticals dispensed with illegal prescriptions, violations of the Controlled Substances Act, misbranding charges, and money laundering charges. Who is this menace to society?"
+      },
+      {
+        "id": "news_38",
+        "source": "news",
+        "textrank_summary": "(CNN)A Connecticut teen who has been forced to have chemotherapy to treat Hodgkin lymphoma will remain in temporary custody of the state for the time being, according to her attorney, Josh Michtom. A Connecticut juvenile court judge issued a written decision Wednesday denying a motion to let the teen, identified in court documents as \"Cassandra C.,\" go home. Representatives for the department have said in court and in conversations with Michtom and Taylor that they will withdraw their pending neglect petition once Cassandra completes her last round of chemo -- expected around the end of April -- and that she'll be allowed to return home.",
+        "lead_3_summary": "(CNN)A Connecticut teen who has been forced to have chemotherapy to treat Hodgkin lymphoma will remain in temporary custody of the state for the time being, according to her attorney, Josh Michtom. A Connecticut juvenile court judge issued a written decision Wednesday denying a motion to let the teen, identified in court documents as \"Cassandra C.,\" go home. The judge also denied a motion for visitation."
+      },
+      {
+        "id": "news_29",
+        "source": "news",
+        "textrank_summary": "\"Who's going to Walkerton with me to burn down Memories Pizza?\" Jessica Dooley of Goshen tweeted, according to the Walkerton Police Department. But for every tweet and Facebook post taking Memories Pizza to task were words of support and a groundswell of financial support. \"Cyber bulling isn't the same as taking your business elsewhere.\" Supporters rallied to a GoFundMe page in support of Memories Pizza.",
+        "lead_3_summary": "(CNN)Standing up for what you believe. What does it cost you? What do you gain?"
+      },
+      {
+        "id": "news_39",
+        "source": "news",
+        "textrank_summary": "Ask Billboard: Will 'Uptown Funk!' be the Hot 100's No. 1 Song of 2015? Ask Billboard: Will 'Uptown Funk!' Be the Hot 100's No. 1 Song of 2015? One song is new to the Hot 100's top 10: La Rose's \"Somebody,\" featuring Jeremih (13-10).",
+        "lead_3_summary": "(CNN)Mark Ronson's \"Uptown Funk!,\" featuring Bruno Mars, is the longest-leading Billboard Hot 100 of the 2010s, ruling the chart for a 13th week. It's also just the 10th single in the Hot 100's entire history to spend at least 13 weeks at No. 1. Plus, newcomer Natalie La Rose reaches the top 10 with her debut hit \"Somebody,\" featuring Jeremih."
+      },
+      {
+        "id": "news_12",
+        "source": "news",
+        "textrank_summary": "(CNN)Seventy years ago, Anne Frank died of typhus in a Nazi concentration camp at the age of 15. But new research released by the Anne Frank House shows that Anne and her older sister, Margot Frank, died at least a month earlier than previously thought. Margot died before Anne.",
+        "lead_3_summary": "(CNN)Seventy years ago, Anne Frank died of typhus in a Nazi concentration camp at the age of 15. Just two weeks after her supposed death on March 31, 1945, the Bergen-Belsen concentration camp where she had been imprisoned was liberated -- timing that showed how close the Jewish diarist had been to surviving the Holocaust. But new research released by the Anne Frank House shows that Anne and her older sister, Margot Frank, died at least a month earlier than previously thought."
+      },
+      {
+        "id": "news_25",
+        "source": "news",
+        "textrank_summary": "Another dissident blogger in Singapore, Roy Ngerng, continues to suffer financial and legal pressure, including the loss of his job, because of a blog post that allegedly accused the city-state's Prime Minister, Lee Hsien Loong, of corruption. Because the print and broadcast media are so totally government controlled, mainstream journalists seldom go to jail any more in Vietnam. The bottom line: Online journalists, operating outside the restraints of mainstream media, have become the most vulnerable targets for governments and independent actors.",
+        "lead_3_summary": "(CNN)Just as mimeograph machines and photocopiers were in their day, online activity -- blogs, YouTube channels, even social media platforms like Facebook and Twitter -- have fully emerged as the alternative to traditional mainstream media. It is not just the low cost of posting online that attracts dissidence, though that in itself is liberating. It is the lack of access to traditional print and broadcast media in authoritarian countries that is really the driving force leading disaffected voices to post online."
+      },
+      {
+        "id": "news_50",
+        "source": "news",
+        "textrank_summary": "A plaintiff in a defamation case must show that the statements were \"of or concerning\" the plaintiff. Defamatory statements about a group are therefore not actionable by the group's individual members, for the most part. Phi Kappa Psi would likely argue that the \"small group\" exception fits it perfectly: Even if the individual members were not identified by name, the defamatory story has been imputed directly to individual members, who have suffered by their association with the group.",
+        "lead_3_summary": "(CNN)According to an outside review by Columbia Journalism School professors, \"(a)n institutional failure at Rolling Stone resulted in a deeply flawed article about a purported gang rape at the University of Virginia.\" The Columbia team concluded that \"The failure encompassed reporting, editing, editorial supervision and fact-checking.\" Hardly a ringing endorsement of the editorial process at the publication. The magazine's managing editor, Will Dana, wrote, \"We would like to apologize to our readers and to all of those who were damaged by our story and the ensuing fallout, including members of the Phi Kappa Psi fraternity and UVA administrators and students.\" Brian Stelter: Fraternity to 'pursue all available legal action' The next question is: . Can UVA, Phi Kappa Psi or any of the other fraternities on campus sue for defamation?"
+      },
+      {
+        "id": "news_7",
+        "source": "news",
+        "textrank_summary": "(CNN)Andrew Getty, one of the heirs to billions of oil money, appears to have died of natural causes, a Los Angeles Police Department spokesman said. Getty's parents, Ann and Gordon Getty, released a statement confirming their son's death and asking for privacy. Gordon Getty, 81, has a net worth of $2.1 billion, according to Forbes.",
+        "lead_3_summary": "(CNN)Andrew Getty, one of the heirs to billions of oil money, appears to have died of natural causes, a Los Angeles Police Department spokesman said. The coroner's preliminary assessment is there was no foul play involved in the death of Getty, grandson of oil tycoon J. Paul Getty, said Detective Meghan Aguilar."
+      },
+      {
+        "id": "policy_26",
+        "source": "policy",
+        "textrank_summary": "PROVISION OF MENTAL HEALTH SERVICES BY DEPARTMENT OF VETERANS AFFAIRS FOR VETERANS AND FAMILY MEMBERS WITH LIMITED ENGLISH PROFICIENCY. Mental health services; languages other than English ``(a) Availability of Counseling in Languages Other Than English.-- In providing counseling and other mental health services authorized by law to a veteran who has limited proficiency in English, the Secretary shall ensure that such counseling and services are available to that veteran in both English and a language other than English in which the veteran is proficient, if requested by the veteran. ``(b) Identification of Limited English Proficient Veterans.--For purposes of this section, the Secretary shall develop procedures for identifying veterans who have limited proficiency in English and of informing those veterans of the provisions of subsection (a).''. (a) System for Access to Services.--The Secretary of Veterans Affairs shall implement a system by which persons with limited English proficiency can meaningfully access the services provided by the Department of Veterans Affairs consistent with, and without unduly burdening, the fundamental mission of that Department.",
+        "lead_3_summary": "SECTION 1. PROVISION OF MENTAL HEALTH SERVICES BY DEPARTMENT OF VETERANS AFFAIRS FOR VETERANS AND FAMILY MEMBERS WITH LIMITED ENGLISH PROFICIENCY. (a) In General.-- (1) Requirement.--Chapter 17 of title 38, United States Code, is amended by inserting after section 1712B the following new section: ``Sec. 1713."
+      },
+      {
+        "id": "policy_83",
+        "source": "policy",
+        "textrank_summary": "NATURAL GAS RESERVE. (a) Finding.--The Secretary may sell products from the Natural Gas Reserve upon a finding that there is a natural gas supply shortage. ``(b) Release of Natural Gas.--After consultation with the natural gas industry, the Secretary shall determine procedures governing the release of natural gas from the Natural Gas Reserve. The procedures shall provide that-- ``(1) the Secretary may-- ``(A) sell natural gas from the Reserve through a competitive process; or ``(B) enter into exchange agreements described in section 192(3); ``(2) in all such sales or exchanges, the Secretary shall receive revenue or its equivalent that provides the Department with fair market value; ``(3) at no time may the natural gas be sold or exchanged resulting in a loss of revenue or value to the United States; and ``(4) the Secretary shall only sell or dispose of the natural gas in the Reserve to entities customarily engaged in the sale and distribution of natural gas. ``(c) Plan.--Within 45 days after the date of the enactment of this section, the Secretary shall transmit to the Congress a plan describing-- ``(1) the acquisition of storage and related facilities or storage services for the Natural Gas Reserve, including the potential use of storage facilities not currently in use; ``(2) the acquisition of natural gas for storage in the Natural Gas Reserve; ``(3) the anticipated methods of disposition of natural gas from the Natural Gas Reserve; ``(4) the estimated costs of establishment, maintenance, and operation of the Natural Gas Reserve; ``(5) efforts the Department will take to minimize any potential need for future drawdowns and ensure that distributors and importers are not discouraged from maintaining and increasing supplies; and ``(6) actions to ensure quality of the natural gas in the Natural Gas Reserve. ``natural gas reserve account ``Sec. 194.",
+        "lead_3_summary": "SEC. 2. NATURAL GAS RESERVE. Title I of the Energy Policy and Conservation Act is amended by-- (1) redesignating part E as part F; (2) redesignating section 191 as section 198; and (3) inserting after part D the following new part E: ``Part E--Natural Gas Reserve ``establishment ``Sec. 191."
+      },
+      {
+        "id": "policy_170",
+        "source": "policy",
+        "textrank_summary": "(4) The National Park Service, the Department of Veterans Affairs, and the Department of Defense administer public lands that are responsible for Confederate commemorative works. (a) In General.--Each Secretary concerned shall-- (1) conduct a full inventory of Confederate commemorative works under the administrative jurisdiction of that Secretary; and (2) submit a copy of that inventory to the Director. (b) Contents of Study.--Using the inventories received pursuant to subsection (a), the Director shall conduct a special resource study that-- (1) examines works, commemorating and interpreting the Civil War, the commemoration thereof, the soldiers, people on the home front and battle lines, and the related locations in the United States from 1861 through 1865; and (2) identifies-- (A) a historical assessment, based on extensive research, of each inventoried Confederate commemorative work; (B) an evaluation of the suitability and feasibility of retaining the Confederate commemorative work; (C) the identification of properties that could meet criteria for listing in the National Register of Historic Places or criteria for designation as National Historic Landmarks or if the Confederate commemorative work is already on the or part of, another designation or district; (D) an evaluation of relevant historical research on, education about, interpretation of, and public awareness of the Confederate commemorative work; and (E) any other matters that the Director determines to be appropriate for this study.",
+        "lead_3_summary": "This Act may be cited as the ``Confederate Commemorative Works Inventory and Joint Resource Study Act''. SEC. 2. FINDINGS."
+      },
+      {
+        "id": "policy_25",
+        "source": "policy",
+        "textrank_summary": "(9) A status of forces agreement may be a multilateral or bilateral agreement addressing the status of United States Armed Forces while present in a foreign country. STATUS OF FORCES AGREEMENT WITH AFGHANISTAN. (b) Mandatory Elements.--The status of forces agreement specified in subsection (a) shall, to the maximum extent practicable-- (1) prohibit the permanent basing or military presence of United States Armed Forces in Afghanistan; (2) provide a date, no later than 1 year after the date on which the agreement is entered into with the Government of Afghanistan, for the complete, safe, and orderly redeployment from Afghanistan of all members of the United States Armed Forces, Department of Defense civilian employees, and contractors working for the Department of Defense; and (3) establish that the temporary presence of United States Armed Forces in Afghanistan is at the request and invitation of the sovereign Government of Afghanistan.",
+        "lead_3_summary": "This Act may be cited as the ``United States-Afghanistan Status of Forces Agreement (SOFA) Act of 2011''. SEC. 2. FINDINGS."
+      },
+      {
+        "id": "policy_104",
+        "source": "policy",
+        "textrank_summary": "In case of any such separation, the credit under this section shall be allowed to the person who on the credit allowance date holds the instrument evidencing the entitlement to the credit and not to the holder of the bond. ``(2) Certain rules to apply.--In the case of a separation described in paragraph (1), the rules of section 1286 shall apply to the qualified zone academy bond as if it were a stripped bond and to the credit under this section as if it were a stripped coupon.'' (d) Allocation of Credit Authority.-- (1) Allocation of limitation.--Section 1397(e)(2) of the Internal Revenue Code of 1986 is amended to read as follows: ``(2) Allocation of limitation.-- ``(A) Allocation among states.-- ``(i) 1998, 1999, 2000, 2001, and 2002 limitations.--The national zone academy bond limitations for calendar years 1998, 1999, 2000, 2001, and 2002 shall be allocated by the Secretary among the States on the basis of their respective populations of individuals below the poverty line (as defined by the Office of Management and Budget). ``(ii) Limitation after 2002.--The national zone academy bond limitation for any calendar year after 2002 shall be allocated by the Secretary among the States in proportion to the respective amounts each such State received for basic grants under subpart 2 of part A of title I of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 6331 et seq.) for the most recent fiscal year ending before such calendar year. ``(B) Allocation to local educational agencies.-- The limitation amount allocated to a State under subparagraph (A) shall be allocated by the State to qualified zone academies within such State. ``(C) Designation subject to limitation amount.-- The maximum aggregate face amount of bonds issued during any calendar year which may be designated under subsection (a) with respect to any qualified zone academy shall not exceed the limitation amount allocated to such academy under subparagraph (B) for such calendar year.'' (2) Unused authority.--Section 1397E(e) of such Code (relating to limitation on amount of bonds designated) is amended-- (A) by striking ``If'' in paragraph (4) and inserting ``Except as provided in paragraph (5), if'', and (B) by adding at the end the following: ``(5) Reallocation for amounts unused for two years.-- Notwithstanding paragraph (4), rules similar to the rules of section 42(h)(3)(D) shall apply for purposes of this section.'' (e) Effective Dates.-- (1) In general.--Except as otherwise provided in this subsection, the amendments made by this section shall apply to obligations issued after December 31, 2001. (2) Repeal of restriction on zone academy bond holders.--In the case of bonds to which section 1397E of the Internal Revenue Code of 1986 (as in effect before the date of the enactment of this Act) applies, the limitation of such section to eligible taxpayers (as defined in subsection (d)(6) of such section) shall not apply after the date of the enactment of this Act.",
+        "lead_3_summary": "SECTION 1. MODIFICATIONS OF TREATMENT OF QUALIFIED ZONE ACADEMY BONDS. (a) Proceeds of Bonds May Be Used for Construction.--Paragraph (5) of section 1397E(d) of the Internal Revenue Code of 1986 (defining qualified purpose) is amended-- (1) by striking ``rehabilitating or repairing'' in subparagraph (A) and inserting ``constructing, rehabilitating, or repairing'', and (2) by redesignating subparagraphs (B), (C), and (D) as subparagraphs (C), (D), and (E), respectively, and by inserting after subparagraph (A) the following: ``(B) acquiring the land on which the facility is to be constructed,''."
+      },
+      {
+        "id": "policy_3",
+        "source": "policy",
+        "textrank_summary": "(2) Termination of status.--Subsection (d) of section 1362 of such Code (relating to termination) is amended by adding at the end the following new paragraph: ``(4) Treatment as partnership after 2014.--An election under subsection (a)-- ``(A) shall not be effective for any taxable year beginning after December 31, 2014, and ``(B) shall be treated as an election under section 7701(a)(2)(B) for taxable years beginning after such date.''. (3) Effective date.--The amendments made by this subsection shall apply to taxable years beginning after December 31, 2004. (2) Tax treatment of s corporation electing unified pass- thru regime.-- (A) In general.--Part IV of subchapter S of chapter 1 of such Code is amended by inserting after section 1379 the following new section: ``SEC. 1379A.",
+        "lead_3_summary": "This Act may be cited as ``Small Business Tax Modernization Act of 2004''. SEC. 2. UNIFIED PASS-THRU ENTITY REGIME."
+      },
+      {
+        "id": "policy_6",
+        "source": "policy",
+        "textrank_summary": "SEC. 2. SEC. 3. Authorization of appropriations. ``Part E--Strategic Gasoline and Fuel Reserve ``Sec. 191.",
+        "lead_3_summary": "This Act may be cited as the ``Strategic Gasoline and Fuel Reserve Act of 2005''. SEC. 2. STRATEGIC GASOLINE AND FUEL RESERVE."
+      },
+      {
+        "id": "policy_2",
+        "source": "policy",
+        "textrank_summary": "This Act may be cited as the ``Merchant Marine of World War II Congressional Gold Medal Act''. (13) The Congressional Gold Medal will be an appropriate way to shed further light on the service of the Merchant Marine in World War II and the instrumental role they played in winning World War II. (a) Award Authorized.--The Speaker of the House of Representatives and the President pro tempore of the Senate shall make appropriate arrangements for the award, on behalf of the Congress, of a single gold medal of appropriate design to the U.S. Merchant Marine of World War II, in recognition of their dedicated and vital service during World War II.",
+        "lead_3_summary": "This Act may be cited as the ``Merchant Marine of World War II Congressional Gold Medal Act''. SEC. 2. FINDINGS."
+      },
+      {
+        "id": "policy_28",
+        "source": "policy",
+        "textrank_summary": "(4) National oil independence goal.--The term ``national oil independence goal'' means the national oil independence goal established under section 3(c). (5) National oil independence plan.--The term ``national oil independence plan'' means the national oil independence plan established under section 3(d). (b) Mission.--The mission of the Council shall be to assist and advise the President in-- (1) establishing the national oil independence goal in numeric terms of barrels per day of oil consumption, based on the most recent consumption estimates by the Energy Information Administration; (2) meeting the national oil independence goal; (3) developing the national oil independence plan and the requests described in section 3(e); (4) coordinating the policies, programs, and activities of the national energy security program in order to implement the national oil independence plan and meet the national oil independence goal; and (5) ensuring that policy decisions and programs are consistent with the energy policy goals of the United States.",
+        "lead_3_summary": "SEC. 2. DEFINITIONS. In this Act: (1) Administrator.--The term ``Administrator'' means the Administrator of the Environmental Protection Agency."
+      },
+      {
+        "id": "policy_13",
+        "source": "policy",
+        "textrank_summary": "Matsunaga Hydrogen Research, Development, and Demonstration Act of 1990 is amended to read as follows: ``SEC. 104. Matsunaga Hydrogen Research, Development, and Demonstration Act of 1990 is amended to read as follows: ``SEC. 106. Matsunaga Hydrogen Research, Development, and Demonstration Act of 1990 is amended to read as follows: ``SEC. 108.",
+        "lead_3_summary": "Walker and George E. Brown, Jr. Hydrogen Energy Act of 2001''. SEC. 2."
+      }
+    ]
+  }
+}

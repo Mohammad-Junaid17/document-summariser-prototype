@@ -1,0 +1,167 @@
+{
+  "device": "cpu",
+  "sample_articles": [
+    {
+      "id": "news_14",
+      "source": "news",
+      "token_count": 346
+    },
+    {
+      "id": "news_39",
+      "source": "news",
+      "token_count": 2016
+    },
+    {
+      "id": "policy_170",
+      "source": "policy",
+      "token_count": 877
+    },
+    {
+      "id": "policy_6",
+      "source": "policy",
+      "token_count": 2258
+    }
+  ],
+  "pegasus_direct": {
+    "model": "google/pegasus-cnn_dailymail",
+    "avg_uncached_sec": 68.95,
+    "avg_cached_sec": 0.00287,
+    "max_peak_memory_mb": 4199.3,
+    "target_under_10s_met": false,
+    "sample_rouge": {
+      "count": 4,
+      "rouge1": 28.93,
+      "rouge2": 12.92,
+      "rougeL": 23.57
+    },
+    "runs": [
+      {
+        "id": "news_14",
+        "source": "news",
+        "token_count": 346,
+        "uncached_sec": 25.36,
+        "cached_sec": 0.00452,
+        "peak_memory_mb": 4199.3
+      },
+      {
+        "id": "news_39",
+        "source": "news",
+        "token_count": 2016,
+        "uncached_sec": 93.66,
+        "cached_sec": 0.00271,
+        "peak_memory_mb": 3339.2
+      },
+      {
+        "id": "policy_170",
+        "source": "policy",
+        "token_count": 877,
+        "uncached_sec": 32.32,
+        "cached_sec": 0.0024,
+        "peak_memory_mb": 3232.8
+      },
+      {
+        "id": "policy_6",
+        "source": "policy",
+        "token_count": 2258,
+        "uncached_sec": 124.48,
+        "cached_sec": 0.00187,
+        "peak_memory_mb": 3243.4
+      }
+    ]
+  },
+  "distilbart_direct": {
+    "model": "sshleifer/distilbart-cnn-12-6",
+    "avg_uncached_sec": 36.23,
+    "avg_cached_sec": 0.00478,
+    "max_peak_memory_mb": 3168.6,
+    "target_under_10s_met": false,
+    "sample_rouge": {
+      "count": 4,
+      "rouge1": 29.05,
+      "rouge2": 12.55,
+      "rougeL": 19.35
+    },
+    "runs": [
+      {
+        "id": "news_14",
+        "source": "news",
+        "token_count": 346,
+        "uncached_sec": 15.0,
+        "cached_sec": 0.00918,
+        "peak_memory_mb": 3168.6
+      },
+      {
+        "id": "news_39",
+        "source": "news",
+        "token_count": 2016,
+        "uncached_sec": 59.6,
+        "cached_sec": 0.00258,
+        "peak_memory_mb": 3168.6
+      },
+      {
+        "id": "policy_170",
+        "source": "policy",
+        "token_count": 877,
+        "uncached_sec": 14.91,
+        "cached_sec": 0.00227,
+        "peak_memory_mb": 3041.1
+      },
+      {
+        "id": "policy_6",
+        "source": "policy",
+        "token_count": 2258,
+        "uncached_sec": 55.41,
+        "cached_sec": 0.00508,
+        "peak_memory_mb": 3041.1
+      }
+    ]
+  },
+  "textrank_distilbart_fallback": {
+    "model": "sshleifer/distilbart-cnn-12-6",
+    "strategy": "TextRank (8 sentences) -> distilbart once (beams=2)",
+    "avg_uncached_sec": 7.01,
+    "avg_cached_sec": 0.00229,
+    "max_peak_memory_mb": 3041.9,
+    "target_under_10s_met": true,
+    "sample_rouge": {
+      "count": 4,
+      "rouge1": 24.46,
+      "rouge2": 9.15,
+      "rougeL": 17.48
+    },
+    "runs": [
+      {
+        "id": "news_14",
+        "source": "news",
+        "token_count": 346,
+        "uncached_sec": 6.91,
+        "cached_sec": 0.0021,
+        "peak_memory_mb": 3041.9
+      },
+      {
+        "id": "news_39",
+        "source": "news",
+        "token_count": 2016,
+        "uncached_sec": 8.99,
+        "cached_sec": 0.00249,
+        "peak_memory_mb": 3041.9
+      },
+      {
+        "id": "policy_170",
+        "source": "policy",
+        "token_count": 877,
+        "uncached_sec": 7.34,
+        "cached_sec": 0.00225,
+        "peak_memory_mb": 3041.9
+      },
+      {
+        "id": "policy_6",
+        "source": "policy",
+        "token_count": 2258,
+        "uncached_sec": 4.8,
+        "cached_sec": 0.00233,
+        "peak_memory_mb": 3041.9
+      }
+    ]
+  }
+}

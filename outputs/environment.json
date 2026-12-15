@@ -1,0 +1,22 @@
+{
+  "python_version": "3.12.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_available": false,
+  "device": "cpu",
+  "ram_total_gb": 13.75,
+  "packages": {
+    "datasets": "5.2.0",
+    "transformers": "5.27.1",
+    "torch": "2.15.0",
+    "psutil": "7.2.2",
+    "rouge-score": "0.1.2",
+    "nltk": "3.10.4",
+    "scikit-learn": "1.10.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "streamlit": "1.68.0",
+    "sentencepiece": "0.2.3",
+    "protobuf": "7.37.0"
+  }
+}

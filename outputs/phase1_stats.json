@@ -1,0 +1,72 @@
+{
+  "cleaning": {
+    "total_articles": 100,
+    "chars_before_total": 646945,
+    "chars_after_total": 561639,
+    "total_chars_removed": 85306,
+    "boilerplate_hits": 44,
+    "captions_removed": 0,
+    "duplicate_paragraphs_removed": 1,
+    "percent_chars_removed": 13.19
+  },
+  "all_100": {
+    "count": 100,
+    "over_1024_tokens": 50,
+    "words_min": 111,
+    "words_median": 805,
+    "words_mean": 885.5,
+    "words_max": 2581,
+    "tokens_min": 139,
+    "tokens_median": 1054,
+    "tokens_mean": 1176.1,
+    "tokens_max": 3617
+  },
+  "news_50": {
+    "count": 50,
+    "over_1024_tokens": 20,
+    "words_min": 111,
+    "words_median": 704,
+    "words_mean": 699.1,
+    "words_max": 1481,
+    "tokens_min": 139,
+    "tokens_median": 852,
+    "tokens_mean": 875.6,
+    "tokens_max": 2016
+  },
+  "policy_50": {
+    "count": 50,
+    "over_1024_tokens": 30,
+    "words_min": 529,
+    "words_median": 896,
+    "words_mean": 1071.9,
+    "words_max": 2581,
+    "tokens_min": 789,
+    "tokens_median": 1190,
+    "tokens_mean": 1476.6,
+    "tokens_max": 3617
+  },
+  "val_10": {
+    "count": 10,
+    "over_1024_tokens": 5,
+    "words_min": 111,
+    "words_median": 909,
+    "words_mean": 939.0,
+    "words_max": 2581,
+    "tokens_min": 139,
+    "tokens_median": 1155,
+    "tokens_mean": 1245.6,
+    "tokens_max": 3617
+  },
+  "test_20": {
+    "count": 20,
+    "over_1024_tokens": 10,
+    "words_min": 262,
+    "words_median": 849,
+    "words_mean": 880.1,
+    "words_max": 1587,
+    "tokens_min": 346,
+    "tokens_median": 1090,
+    "tokens_mean": 1177.5,
+    "tokens_max": 2258
+  }
+}

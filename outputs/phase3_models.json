@@ -1,0 +1,317 @@
+{
+  "device": "cuda",
+  "models": {
+    "sshleifer/distilbart-cnn-12-6": {
+      "overall": {
+        "count": 10,
+        "rouge1": 36.99,
+        "rouge2": 15.99,
+        "rougeL": 27.08
+      },
+      "news": {
+        "count": 5,
+        "rouge1": 41.65,
+        "rouge2": 16.02,
+        "rougeL": 30.44
+      },
+      "policy": {
+        "count": 5,
+        "rouge1": 32.32,
+        "rouge2": 15.96,
+        "rougeL": 23.71
+      },
+      "total_time_sec": 25.53,
+      "avg_time_sec": 2.55,
+      "predictions": [
+        {
+          "id": "news_10",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 3.3,
+          "peak_memory_mb": 2612.6,
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday . He's been charged with engaging in conduct in preparation of acts of terrorism . Rashid is due to appear in Westminster Magistrates' Court on Wednesday ."
+        },
+        {
+          "id": "news_22",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 2.62,
+          "peak_memory_mb": 2612.6,
+          "summary": "California is a breadbasket to the nation, growing more than a third of its vegetables and nearly two-thirds of its fruits and nuts . A strong dollar allows producers to import crops that may be withering under the absence of rain . The 2014 wine grape harvest was \"third in a string of great vintages this decade,\" the Wine Institute says ."
+        },
+        {
+          "id": "news_36",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 2.33,
+          "peak_memory_mb": 2612.6,
+          "summary": "The dates for both Passover and Easter are determined by moon phases . The first known mention of the bunny and eggs in writing was in 1682 . Kool-aid may have been invented as a playful explanation for children on where eggs came from ."
+        },
+        {
+          "id": "news_1",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 0.8,
+          "peak_memory_mb": 2612.6,
+          "summary": "Theia is a one-year-old bully breed mix who was hit by a car and buried in a field . She managed to stagger to a nearby farm, dirt-covered and emaciated, where she was found by a worker . She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity ."
+        },
+        {
+          "id": "news_35",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 1.1,
+          "peak_memory_mb": 2612.6,
+          "summary": "Terrorist group Al-Shabaab has claimed an attack on Garissa University College in eastern Kenya . The attack is another step in the ongoing escalation of the terrorist group's activities . It is a clear indicator that the security situation in East Africa is deteriorating fast, writes Joshua Mathewson . He says the group is driven by radical and exclusivist interpretations of Islam ."
+        },
+        {
+          "id": "policy_12",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 0.9,
+          "peak_memory_mb": 2612.6,
+          "summary": "Section 496(a) of the Higher Education Act of 1965 (20 U.S.C. 1099b(a)(3)(B) is amended to read as follows: \"Such agency or association shall apply procedures throughout the accrediting process\""
+        },
+        {
+          "id": "policy_23",
+          "source": "policy",
+          "num_chunks": 2,
+          "elapsed_sec": 3.27,
+          "peak_memory_mb": 2612.6,
+          "summary": "Section 1846 of the Social Security Act (42 U.S.C. 1395w-2) is amended by adding at the end of the following new subsection . Each provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests shall post in a conspicuous place a notice to employees that indicates the manner in which to report instances of noncompliance ."
+        },
+        {
+          "id": "policy_7",
+          "source": "policy",
+          "num_chunks": 4,
+          "elapsed_sec": 7.09,
+          "peak_memory_mb": 2612.7,
+          "summary": "An annual pension under this subpart shall be paid to one or more survivors of the deceased public safety officer . The amount used to determine the amount of an annual pension will be the greater of the annual base salary of the officer at the time of death, adjusted in accordance with subsection (b) Cost of Living Adjustments . An application must be accompanied by certification from the head of the public safety agency, organization, or unit that employed the applicant is claiming eligibility, certifying that such officer is a deceased or disabled officer ."
+        },
+        {
+          "id": "policy_30",
+          "source": "policy",
+          "num_chunks": 3,
+          "elapsed_sec": 3.33,
+          "peak_memory_mb": 2461.1,
+          "summary": "Section 3511 of title 38, United States Code is amended to read as follows: \"Treatment of certain interruptions in pursuit of programs of education'' Section 3541 of such title is amended: \"Special restorative training'' Section 3695(a)(4) is amended by striking ''35,'' and inserting ''thirtieth birthday''"
+        },
+        {
+          "id": "policy_127",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 0.79,
+          "peak_memory_mb": 2461.1,
+          "summary": "The Secretary of Agriculture shall sell, under terms established by the Secretary of the Treasury, distressed notes and other obligations held by the Department of Agriculture . Of the proceeds from the sale of the notes and obligations, 50 percent shall be deposited in an account specifically designated for purposes of carrying out infrastructure projects in low-income communities ."
+        }
+      ]
+    },
+    "facebook/bart-large-cnn": {
+      "overall": {
+        "count": 10,
+        "rouge1": 35.39,
+        "rouge2": 14.68,
+        "rougeL": 26.18
+      },
+      "news": {
+        "count": 5,
+        "rouge1": 35.09,
+        "rouge2": 10.98,
+        "rougeL": 25.4
+      },
+      "policy": {
+        "count": 5,
+        "rouge1": 35.68,
+        "rouge2": 18.37,
+        "rougeL": 26.95
+      },
+      "total_time_sec": 27.52,
+      "avg_time_sec": 2.75,
+      "predictions": [
+        {
+          "id": "news_10",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 0.83,
+          "peak_memory_mb": 2479.3,
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday. He's been charged with engaging in conduct in preparation of acts of terrorism. Rashid is due to appear in Westminster Magistrates' Court on Wednesday."
+        },
+        {
+          "id": "news_22",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 2.81,
+          "peak_memory_mb": 2479.3,
+          "summary": "The 2014 wine grape harvest was \"third in a string of great vintages this decade,\" the Wine Institute says. A strong dollar allows producers to import crops that may be withering under the absence of West Coast rain or other misfortunes."
+        },
+        {
+          "id": "news_36",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 2.82,
+          "peak_memory_mb": 2479.3,
+          "summary": "The first known mention of the bunny and the eggs in writing was in 1682. German immigrants appear to have brought it to North America in the 1700s. Some credit the region with inadvertently inventing the Christmas tree."
+        },
+        {
+          "id": "news_1",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 1.21,
+          "peak_memory_mb": 2479.3,
+          "summary": "Theia, a one-year-old bully breed mix, was hit by a car and buried in a field. Four days after her apparent death, the dog managed to stagger to a nearby farm. She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity. She still requires surgery to help her breathe."
+        },
+        {
+          "id": "news_35",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 1.39,
+          "peak_memory_mb": 2479.3,
+          "summary": "Somalia-based Al-Shabaab has been behind a string of recent attacks in Kenya. It is predominantly driven by the same radical interpretation of the Koran as al-Qaeda and ISIS. But the entire region also suffers from a range of other problems."
+        },
+        {
+          "id": "policy_12",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 1.34,
+          "peak_memory_mb": 2479.3,
+          "summary": "Section 496(a) of the Higher Education Act of 1965 (20 U.S.C. 1099b(a)(3)(B) is amended. The Secretary may issue regulations to further define due process requirements as needed to protect accredited institutions."
+        },
+        {
+          "id": "policy_23",
+          "source": "policy",
+          "num_chunks": 2,
+          "elapsed_sec": 3.64,
+          "peak_memory_mb": 2479.3,
+          "summary": "Section 1846 of the Social Security Act (42 U.S.C. 1395w-2) is amended by adding at the end the following new subsection. Each provider or clinical laboratory approved for participation under this title to provide clinical diagnostic laboratory tests shall post in a conspicuous place a notice to employees."
+        },
+        {
+          "id": "policy_7",
+          "source": "policy",
+          "num_chunks": 4,
+          "elapsed_sec": 7.32,
+          "peak_memory_mb": 2479.3,
+          "summary": "Section 1212(a)(1) of the Omnibus Crime Control and Safe Streets Act of 1968. An annual pension under this subpart shall be paid to one or more survivors of the deceased public safety officer. The maximum amount of a scholarship award under this section for a kindergarten, elementary school, or secondary school student shall not exceed the lesser of the following."
+        },
+        {
+          "id": "policy_30",
+          "source": "policy",
+          "num_chunks": 3,
+          "elapsed_sec": 4.57,
+          "peak_memory_mb": 2479.3,
+          "summary": "The bill would extend educational assistance to veterans and their dependents. It would also extend the age of eligibility for such assistance. The bill would also provide for special restorative training for eligible veterans."
+        },
+        {
+          "id": "policy_127",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 1.59,
+          "peak_memory_mb": 2479.3,
+          "summary": "The Secretary of Agriculture shall sell, under terms established by the Secretary of the Treasury, distressed notes and other obligations held by the Department of Agriculture. 50 percent of the proceeds from the sale of the notes and obligations shall be deposited in an account specifically designated for purposes of carrying out infrastructure projects in low-income communities."
+        }
+      ]
+    },
+    "google/pegasus-cnn_dailymail": {
+      "overall": {
+        "count": 10,
+        "rouge1": 37.08,
+        "rouge2": 15.12,
+        "rougeL": 27.3
+      },
+      "news": {
+        "count": 5,
+        "rouge1": 42.17,
+        "rouge2": 15.92,
+        "rougeL": 31.22
+      },
+      "policy": {
+        "count": 5,
+        "rouge1": 31.98,
+        "rouge2": 14.32,
+        "rougeL": 23.38
+      },
+      "total_time_sec": 37.61,
+      "avg_time_sec": 3.76,
+      "predictions": [
+        {
+          "id": "news_10",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 2.19,
+          "peak_memory_mb": 3997.6,
+          "summary": "Yahya Rashid, a UK national from northwest London, was detained at Luton airport on Tuesday . He's been charged with engaging in conduct in preparation of acts of terrorism, police say ."
+        },
+        {
+          "id": "news_22",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 4.01,
+          "peak_memory_mb": 3998.1,
+          "summary": "California produces more than a third of the nation's vegetables . The state is also home to nearly two-thirds of its fruits and nuts, and a good supply of wine ."
+        },
+        {
+          "id": "news_36",
+          "source": "news",
+          "num_chunks": 2,
+          "elapsed_sec": 4.88,
+          "peak_memory_mb": 3998.1,
+          "summary": "Easter doesn't fall on the same day every year but shifts around in spring depending upon cosmic events . The first known mention of the bunny and the eggs in writing was in 1682 ."
+        },
+        {
+          "id": "news_1",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 1.56,
+          "peak_memory_mb": 3614.1,
+          "summary": "Theia, a white-and-black bully breed mix, was apparently hit by a car and buried in a field . Four days later, the dog staggers to a nearby farm, covered in dirt and emaciated ."
+        },
+        {
+          "id": "news_35",
+          "source": "news",
+          "num_chunks": 1,
+          "elapsed_sec": 1.32,
+          "peak_memory_mb": 3366.6,
+          "summary": "The terrorist group Al-Shabaab has claimed an attack on Garissa University College in eastern Kenya . The attack is another step in the ongoing escalation of the terrorist group's activities ."
+        },
+        {
+          "id": "policy_12",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 1.65,
+          "peak_memory_mb": 3238.9,
+          "summary": "The Higher Education Act of 1965 (20 U.S.C. 1099b(a)) is amended to read as follows . The term meetings' includes all meetings, hearings, appeals, deliberations, and votes on accreditation matters regarding any educational institution or on accreditation standards, policies, or procedures ."
+        },
+        {
+          "id": "policy_23",
+          "source": "policy",
+          "num_chunks": 2,
+          "elapsed_sec": 4.51,
+          "peak_memory_mb": 3238.9,
+          "summary": "Each provider or clinical laboratory approved for participation under this title shall post in a conspicuous place a notice to employees that indicates the manner in which to report instances of noncompliance . No action may be brought under subparagraph (B) more than 2 years after the discrimination or retaliation with respect to which the action is brought ."
+        },
+        {
+          "id": "policy_7",
+          "source": "policy",
+          "num_chunks": 4,
+          "elapsed_sec": 9.44,
+          "peak_memory_mb": 3238.9,
+          "summary": "Officer's child or spouse who is eligible to receive benefits under section 1201(b) is also eligible . An annual pension under this subpart shall be paid to one or more survivors of the deceased public safety officer ."
+        },
+        {
+          "id": "policy_30",
+          "source": "policy",
+          "num_chunks": 3,
+          "elapsed_sec": 5.87,
+          "peak_memory_mb": 3238.9,
+          "summary": "The Secretary may, at the request of an eligible person, determine whether such person is in need of special restorative training . The age of eligibility for dependents of veterans is extended to twenty-sixth birthday ."
+        },
+        {
+          "id": "policy_127",
+          "source": "policy",
+          "num_chunks": 1,
+          "elapsed_sec": 2.18,
+          "peak_memory_mb": 3238.9,
+          "summary": "The Secretary of Agriculture shall sell, under terms established by the Secretary of the Treasury, distressed notes and other obligations held by the Department of Agriculture . 50 percent of the proceeds from the sale of the notes and obligations shall be deposited in an account specifically designated for purposes of carrying out infrastructure projects in low-income communities ."
+        }
+      ]
+    }
+  }
+}
